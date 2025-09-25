@@ -9,7 +9,7 @@ require('dd-trace').init({
 });
 
 const bunyan = require('bunyan');
-const logger = bunyan.createLogger({ name: 'runtime-sca', level: 'debug' });
+const logger = bunyan.createLogger({ name: 'static-sca', level: 'debug' });
 
 const express = require('express');
 const path = require('path');
